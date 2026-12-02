@@ -103,6 +103,8 @@ SteamCMD is Valve's official tool, and the zip is built locally. If your AV hold
 - **Where do the files go in the game?** Unzip and follow the mod's instructions — usually a folder inside its Mods or workshop content directory.
 - **Huge mods?** Work, but keep about twice the size free while zipping.
 
+<img width="592" height="634" alt="Screenshot_5" src="https://github.com/user-attachments/assets/218552db-58e7-489f-b6a9-dc9ed8117033" />
+
 ## Release info
 
 - **Version:** 1.0.2
@@ -116,7 +118,3 @@ SteamCMD is Valve's official tool, and the zip is built locally. If your AV hold
 Created by **5tratz**
 
 Not affiliated with Valve Corporation. Steam and Steam Workshop are trademarks of Valve. Mods belong to their authors: download for personal use; don't re-upload someone else's work.
-
-<img width="601" height="470" alt="Screenshot_4" src="https://github.com/user-attachments/assets/c5ea87f3-6039-4e1d-8980-c85fc10e3725" />
-
-<img width="592" height="634" alt="Screenshot_5" src="https://github.com/user-attachments/assets/218552db-58e7-489f-b6a9-dc9ed8117033" />
