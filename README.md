@@ -1,12 +1,10 @@
 # Steam-Workshop-Downloader
 
-# Steam Workshop Downloader v1.0.2
-
 A small Windows app that downloads public Steam Workshop items **without subscribing**, then hands you a ready-to-use ZIP.
 
 No login. No Steam client. No browser extension. Paste a link, press **Download**, done.
 
-![Steam Workshop Downloader](source/preview.png)
+<img width="597" height="468" alt="Screenshot_3" src="https://github.com/user-attachments/assets/fa08f26f-acbd-4974-b88a-f2513cad6c40" />
 
 ---
 
@@ -115,11 +113,9 @@ SteamCMD is Valve's official tool, and the zip is built locally. If your AV hold
 
 ## Credits
 
-Created by **5tratz** — https://modcent.xyz/
+Created by **5tratz**
 
 Not affiliated with Valve Corporation. Steam and Steam Workshop are trademarks of Valve. Mods belong to their authors: download for personal use; don't re-upload someone else's work.
-
-<img width="597" height="468" alt="Screenshot_3" src="https://github.com/user-attachments/assets/fa08f26f-acbd-4974-b88a-f2513cad6c40" />
 
 <img width="601" height="470" alt="Screenshot_4" src="https://github.com/user-attachments/assets/c5ea87f3-6039-4e1d-8980-c85fc10e3725" />
 
