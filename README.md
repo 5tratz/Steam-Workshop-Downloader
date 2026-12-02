@@ -14,13 +14,13 @@ It asks Steam's public API which game an item belongs to, then runs Valve's own 
 
 - Works with a full Workshop URL or just the numeric ID
 - Saves the zip as `ItemTitle_3805926584.zip`, so two mods with similar names never overwrite each other
-- Nothing is added to your Steam account — no subscription, no favourites, no history
+- Nothing is added to your Steam account - no subscription, no favourites, no history
 
 Example: `https://steamcommunity.com/sharedfiles/filedetails/?id=3805926584` (a Core Keeper mod) becomes `InstantPortalCharge_3805926584.zip`.
 
 ## Features
 
-- **One file.** `Steam Workshop Downloader.exe`, ~116 KB. No installer, no runtime to install — it uses the .NET Framework that already ships with Windows 10/11.
+- **One file.** `Steam Workshop Downloader.exe`, ~116 KB. No installer, no runtime to install - it uses the .NET Framework that already ships with Windows 10/11.
 - **You choose where files go.** Any folder, and it's remembered next time (defaults to Desktop).
 - **Automatic SteamCMD setup.** Fetched once (~3 MB) into `%LOCALAPPDATA%\SteamWorkshopHelper`, then Valve keeps it updated.
 - **Live feedback.** Item name, current step and a running timer, so a slow first run never looks frozen.
@@ -40,10 +40,10 @@ Example: `https://steamcommunity.com/sharedfiles/filedetails/?id=3805926584` (a 
 
 | Limitation | Why |
 | --- | --- |
-| **Collections** | Item-level only — open each item and download them one at a time. |
+| **Collections** | Item-level only - open each item and download them one at a time. |
 | **Workshops that require owning the game** | Valve refuses anonymous SteamCMD downloads for those. The app says so instead of failing silently. |
 | **Deleted, private or region-locked items** | Steam won't serve them to anyone. |
-| **Install the mod for you** | Every game differs — unzip and follow the mod author's instructions. |
+| **Install the mod for you** | Every game differs - unzip and follow the mod author's instructions. |
 | **Paid content or DRM** | Out of scope. This only fetches public Workshop files. |
 | **Linux / macOS** | It's a Windows Forms app. |
 | **Auto-update itself** | Download a new release manually. |
@@ -53,7 +53,7 @@ Also worth knowing:
 
 - Large mods need roughly **2× their size free** while they're downloaded and zipped.
 - **SteamCMD's very first run is slower** because it updates itself.
-- Whether a specific Workshop works depends on Valve's anonymous access for that game — the app reports exactly which case you hit.
+- Whether a specific Workshop works depends on Valve's anonymous access for that game - the app reports exactly which case you hit.
 
 ## Requirements
 
@@ -65,7 +65,7 @@ Also worth knowing:
 ## How to use
 
 1. Download `Steam Workshop Downloader.exe`.
-2. Run it. On first launch, Windows SmartScreen may appear — click **More info → Run anyway**. The binary is unsigned, so a brand-new build has no reputation yet.
+2. Run it. On first launch, Windows SmartScreen may appear - click **More info → Run anyway**. The binary is unsigned, so a brand-new build has no reputation yet.
 3. Paste the Workshop link (or just the ID) into the first field.
 4. Pick a **Save to** folder, then press **Download** (or Enter).
 5. The zip appears in that folder, and Explorer opens it.
